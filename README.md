@@ -9,7 +9,7 @@ Want to support development and server costs? [Click Here](https://www.patreon.c
 * Private server free from Beat Saber official; allowing Quest to play freely on modded installs
 * Crossplay between all compatible platforms
 * Custom songs between platforms
-* 10 Player lobbies
+* 20 Player lobbies
 
 ## Requirements
 This version supports Beat Saber 1.37.0+ with mods:

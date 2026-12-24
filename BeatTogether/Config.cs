@@ -17,7 +17,7 @@ namespace BeatTogether
         public const string BeatTogetherHostName = "master.beattogether.systems";
         public const string BeatTogetherApiUri = "http://master.beattogether.systems:8989";
         public const string BeatTogetherStatusUri = "http://master.beattogether.systems/status";
-        public const int BeatTogetherMaxPartySize = 100;
+        public const int BeatTogetherMaxPartySize = 20;
 
         public virtual string SelectedServer { get; set; } = BeatTogetherServerName;
 
@@ -30,8 +30,15 @@ namespace BeatTogether
             
             foreach (var server in Servers)
             {
-                if (server.ServerName == BeatTogetherServerName)
+                if (server.ServerName == BeatTogetherServerName) {
                     haveBtServer = true;
+                    // Re-Adjust MaxPartySize to a value that makes sense, 
+                    // we still allow adjustment to other values
+                    // TODO: Remove this patch again in a later version.
+                    if (server.MaxPartySize == 100)
+                        server.MaxPartySize = BeatTogetherMaxPartySize;
+                }
+
                 
                 // Try to auto migrate API URL if missing from older configs
                 if (string.IsNullOrEmpty(server.ApiUrl))
