@@ -45,7 +45,7 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="BeatSaber.ViewSystem" Publicize="true">
-      <HintPath>..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\Beat Saber\Beat Saber_Data\Managed\BeatSaber.ViewSystem.dll</HintPath>
+      <HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\BeatSaber.ViewSystem.dll</HintPath>
     </Reference>
     <Reference Include="BSML, Version=1.4.2.0, Culture=neutral, processorArchitecture=MSIL">
       <Private>False</Private>
