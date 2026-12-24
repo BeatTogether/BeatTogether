@@ -3,13 +3,13 @@
   "id": "BeatTogether",
   "name": "BeatTogether",
   "author": "Goobwabber",
-  "version": "2.2.1",
+  "version": "2.2.7",
   "description": "A multiplayer private server for the modding community. Supports crossplay between PC and Quest.",
-  "gameVersion": "1.37.5",
+  "gameVersion": "1.47.0",
   "dependsOn": {
-    "BSIPA": "^4.3.3",
-    "BeatSaberMarkupLanguage": "^1.12.0",
-    "SiraUtil": "^3.1.7",
-    "MultiplayerCore": "^1.5.0"
+    "BSIPA": "^4.3.8",
+    "BeatSaberMarkupLanguage": "^1.14.3",
+    "SiraUtil": "^3.5.1",
+    "MultiplayerCore": "^1.6.9"
   }
 }
